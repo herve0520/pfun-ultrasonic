@@ -1,4 +1,4 @@
-# appSOS
+# appSOS (pfun-ultrasonic)
 
 利用超聲波來製造求救訊號，透過18khz~20khz來傳送訊號。有固定的格式，包含gps、age、id、timestemp、seq no、battery level。
 
